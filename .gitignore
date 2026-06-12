@@ -1,0 +1,25 @@
+# Java build output
+*.class
+bin/
+
+# IDE and editor local state
+.vscode/
+.idea/
+*.iml
+__CREATED_BY_JAVA_LANGUAGE_SERVER__/
+
+# macOS
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Runtime-generated match history
+match_history.txt
+
+# YOLO local training artifacts
+yolo/*.zip
+yolo/**/__pycache__/
+yolo/**/candy_result.txt
